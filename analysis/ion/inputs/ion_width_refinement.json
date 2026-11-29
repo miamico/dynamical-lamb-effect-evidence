@@ -1,0 +1,10 @@
+{
+  "quadrature_order": 25,
+  "phonon_levels": 6,
+  "best_width_kHz": 0.3780874067489223,
+  "best_G_over_2pi_kHz": 0.9987758818227597,
+  "threshold_sse": 0.4494204047080475,
+  "zero_width_accepted": true,
+  "upper_profile_crossing_kHz": 0.5743728529245173,
+  "G_over_2pi_at_upper_crossing_kHz": 0.9876672485843424
+}

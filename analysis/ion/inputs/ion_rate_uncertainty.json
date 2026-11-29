@@ -1,0 +1,207 @@
+{
+  "scipy_version": "1.17.0",
+  "nlopt_version": "2.11.0",
+  "parameter_order": [
+    "offset",
+    "amplitude",
+    "decay_per_ms",
+    "frequency_kHz",
+    "phase_rad_if_free"
+  ],
+  "complete_figure": {
+    "marker_count": 30,
+    "fits": {
+      "equal_free_phase": {
+        "parameters": [
+          0.5448237709279234,
+          0.42136594271026157,
+          0.023697206113635252,
+          2.0328643732750686,
+          -0.03242417836628467
+        ],
+        "f_kHz": 2.0328643732750686,
+        "C_kHz": 1.0164321866375343,
+        "NLopt_f_kHz": 2.032864376221612,
+        "sum_squared_residuals": 0.32993655963190005,
+        "nominal_residual_df": 25,
+        "scipy_multistart": {
+          "starts": 36,
+          "attaining_minimum": 36
+        },
+        "local_corr_f_phase": -0.867675226573142,
+        "residual_scale_F_profile_95_kHz": [
+          1.9895848246287084,
+          2.0760585157066322
+        ]
+      },
+      "equal_zero_phase": {
+        "parameters": [
+          0.5441332272045758,
+          0.4228037184402628,
+          0.026913957176439157,
+          2.02888958085874
+        ],
+        "f_kHz": 2.02888958085874,
+        "C_kHz": 1.01444479042937,
+        "NLopt_f_kHz": 2.0288895822670803,
+        "sum_squared_residuals": 0.33056208775792617,
+        "nominal_residual_df": 26,
+        "scipy_multistart": {
+          "starts": 18,
+          "attaining_minimum": 17
+        }
+      },
+      "halfwidth_free_phase": {
+        "parameters": [
+          0.5359347630273641,
+          0.42321346116742425,
+          0.011533856576882882,
+          2.0493075374891077,
+          -0.09033624655363247
+        ],
+        "f_kHz": 2.0493075374891077,
+        "C_kHz": 1.0246537687445538,
+        "NLopt_f_kHz": 2.049307537908529,
+        "sum_squared_residuals": 80.33466288237881,
+        "nominal_residual_df": 25,
+        "scipy_multistart": {
+          "starts": 36,
+          "attaining_minimum": 36
+        },
+        "local_corr_f_phase": -0.8232941605093281,
+        "residual_scale_F_profile_95_kHz": [
+          2.010552777721097,
+          2.088668356235692
+        ]
+      },
+      "halfwidth_zero_phase": {
+        "parameters": [
+          0.5339370622900995,
+          0.4240822901302172,
+          0.01704751182957788,
+          2.038426300478421
+        ],
+        "f_kHz": 2.038426300478421,
+        "C_kHz": 1.0192131502392106,
+        "NLopt_f_kHz": 2.038426302194662,
+        "sum_squared_residuals": 81.94516220512806,
+        "nominal_residual_df": 26,
+        "scipy_multistart": {
+          "starts": 18,
+          "attaining_minimum": 18
+        }
+      }
+    },
+    "equal_free_phase_wild_bootstrap": {
+      "draws": 4999,
+      "seed": 20261128,
+      "sd_kHz": 0.02867926424360407,
+      "percentiles_2p5_50_97p5_kHz": [
+        1.980737713575528,
+        2.0320708076182457,
+        2.0828853723789056
+      ]
+    },
+    "leave_one_point_out_frequency_range_kHz": [
+      2.004467412775323,
+      2.043514315317183
+    ],
+    "rms_phonons": 0.10487080299617875,
+    "lag1_residual_correlation_descriptive": 0.19888396334379466
+  },
+  "both_cap_subset_fits": {
+    "equal_free_phase": {
+      "parameters": [
+        0.5471852940091336,
+        0.4144198663523288,
+        9.23698654477236e-27,
+        2.0471498752181314,
+        -0.1337784691637054
+      ],
+      "f_kHz": 2.0471498752181314,
+      "C_kHz": 1.0235749376090657,
+      "NLopt_f_kHz": 2.0471498820139358,
+      "sum_squared_residuals": 0.29587565216055145,
+      "nominal_residual_df": 16,
+      "scipy_multistart": {
+        "starts": 36,
+        "attaining_minimum": 31
+      },
+      "local_corr_f_phase": -0.92538641694065,
+      "residual_scale_F_profile_95_kHz": [
+        1.9743957580179372,
+        2.127482858768013
+      ]
+    },
+    "equal_zero_phase": {
+      "parameters": [
+        0.5411262936219718,
+        0.41619257400993126,
+        3.967014701968043e-17,
+        2.0310286945316074
+      ],
+      "f_kHz": 2.0310286945316074,
+      "C_kHz": 1.0155143472658037,
+      "NLopt_f_kHz": 2.03102869477453,
+      "sum_squared_residuals": 0.30022632964369683,
+      "nominal_residual_df": 17,
+      "scipy_multistart": {
+        "starts": 18,
+        "attaining_minimum": 16
+      }
+    },
+    "halfwidth_free_phase": {
+      "parameters": [
+        0.5305327032113614,
+        0.4194674000604281,
+        5.0362657172646707e-26,
+        2.0580511334630596,
+        -0.14386187745103443
+      ],
+      "f_kHz": 2.0580511334630596,
+      "C_kHz": 1.0290255667315298,
+      "NLopt_f_kHz": 2.0580511372175403,
+      "sum_squared_residuals": 68.04437122278061,
+      "nominal_residual_df": 16,
+      "scipy_multistart": {
+        "starts": 36,
+        "attaining_minimum": 28
+      },
+      "local_corr_f_phase": -0.8955702525427066,
+      "residual_scale_F_profile_95_kHz": [
+        1.9954002277738434,
+        2.132065459298006
+      ]
+    },
+    "halfwidth_zero_phase": {
+      "parameters": [
+        0.5226537472555477,
+        0.4214763865230973,
+        2.635962299017092e-17,
+        2.0416282562948087
+      ],
+      "f_kHz": 2.0416282562948087,
+      "C_kHz": 1.0208141281474044,
+      "NLopt_f_kHz": 2.0416282572593545,
+      "sum_squared_residuals": 69.51281055268674,
+      "nominal_residual_df": 17,
+      "scipy_multistart": {
+        "starts": 18,
+        "attaining_minimum": 17
+      }
+    }
+  },
+  "prediction_sensitivity": {
+    "x_kHz": 1.92,
+    "u": 1.5,
+    "nominal_C_kHz": 1.0712380951873914,
+    "nominal_f_kHz": 2.142476190374783,
+    "C_gradient_wrt_x_and_u": [
+      0.5579365079100997,
+      0.26855039960803523
+    ],
+    "fractional_C_change_per_fractional_u_change": 0.37603741056425616,
+    "x_kHz_if_entire_central_difference_were_in_x": 1.8217703488249095,
+    "u_if_entire_central_difference_were_in_u_lower_Bessel_branch": 1.3347781006147785
+  }
+}
