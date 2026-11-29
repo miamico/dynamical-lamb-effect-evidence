@@ -1,0 +1,97 @@
+{
+  "frequency_definition": "population frequency 2G/(2 pi), kHz",
+  "fit_choice": "Separate fixed-zero-phase damped cosines with independent amplitudes, offsets, decay rates and frequencies; equal weights for main results",
+  "selection": "Interior points with both error-bar caps recoverable under the archive selection. The two channels use different time grids.",
+  "branch_measurements": {
+    "control_projected_spin_z": [
+      {
+        "waveform_u": 0.5822,
+        "retained_markers": 8,
+        "retained_time_range_ms": [
+          0.04770992366412214,
+          0.5576335877862595
+        ],
+        "span_in_nominal_periods": 0.5461927163821684,
+        "nominal_population_kHz": 1.0711264348213185,
+        "fit_population_kHz": 1.1456083347133297,
+        "deviation_percent_of_nominal": 6.953604865931262,
+        "inverse_squared_halfbar_fit_kHz": 1.1486979397114316,
+        "unweighted_leave_one_out_range_kHz": [
+          1.1042626338011714,
+          1.1863183413363334
+        ]
+      },
+      {
+        "waveform_u": 1.5,
+        "retained_markers": 10,
+        "retained_time_range_ms": [
+          0.0900763358778626,
+          0.5576335877862595
+        ],
+        "span_in_nominal_periods": 1.001730279850805,
+        "nominal_population_kHz": 2.142476190374783,
+        "fit_population_kHz": 2.3538000165267428,
+        "deviation_percent_of_nominal": 9.86353207103754,
+        "inverse_squared_halfbar_fit_kHz": 2.3545607432676787,
+        "unweighted_leave_one_out_range_kHz": [
+          2.337283569989343,
+          2.3705116983715535
+        ]
+      }
+    ],
+    "control_projected_mean_phonon_number": [
+      {
+        "waveform_u": 0.5822,
+        "retained_markers": 10,
+        "retained_time_range_ms": [
+          0.13244274809160306,
+          0.5576335877862595
+        ],
+        "span_in_nominal_periods": 0.4554331482408201,
+        "nominal_population_kHz": 1.0711264348213185,
+        "fit_population_kHz": 1.055731432873666,
+        "deviation_percent_of_nominal": -1.4372721508101538,
+        "inverse_squared_halfbar_fit_kHz": 1.0395328719892103,
+        "unweighted_leave_one_out_range_kHz": [
+          0.9947055986232706,
+          1.0841104589920363
+        ]
+      },
+      {
+        "waveform_u": 1.5,
+        "retained_markers": 12,
+        "retained_time_range_ms": [
+          0.04770992366412214,
+          0.5152671755725191
+        ],
+        "span_in_nominal_periods": 1.001730279850805,
+        "nominal_population_kHz": 2.142476190374783,
+        "fit_population_kHz": 2.0706906372722895,
+        "deviation_percent_of_nominal": -3.3505881383884106,
+        "inverse_squared_halfbar_fit_kHz": 2.0793436432185004,
+        "unweighted_leave_one_out_range_kHz": [
+          2.0582012113998966,
+          2.0848243736802408
+        ]
+      }
+    ]
+  },
+  "spin_motion_difference_percent_of_pair_mean": [
+    8.16565467657748,
+    12.797377208215593
+  ],
+  "fig3d_checkpoint": {
+    "time_ms": 0.30267175572519084,
+    "joint_plus_number": 0.6024978466838932,
+    "joint_minus_number": 0.08397932816537468,
+    "published_graphical_halfwidths_plus_minus": [
+      0.07019810508182601,
+      0.03660637381567614
+    ],
+    "observed_difference": 0.5185185185185185,
+    "ideal_balanced_branches_difference": 0.760387617449385,
+    "observed_minus_ideal": -0.2418690989308665,
+    "classical_incoherent_branches_prediction": 0.0,
+    "interpretation": "Unnormalized joint control-projected means; their difference isolates a control-branch interference matrix element. The ideal value uses the nominal rates, initial vacuum, aligned phases, equal branch amplitudes, and lossless evolution."
+  }
+}

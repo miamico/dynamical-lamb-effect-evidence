@@ -1,0 +1,58 @@
+{
+  "fig3_ideal_population_kHz": [
+    1.0711264348213185,
+    2.142476190374783
+  ],
+  "fig3_ideal_ratio": 2.0002084914767164,
+  "fig3a": {
+    "number_markers": [
+      8,
+      10
+    ],
+    "unweighted": {
+      "frequency_kHz": [
+        1.1456083347133297,
+        2.3538000165267428
+      ],
+      "ratio": 2.0546289209005657
+    },
+    "weighted": {
+      "frequency_kHz": [
+        1.1486979397114316,
+        2.3545607432676787
+      ],
+      "ratio": 2.049764922412219
+    }
+  },
+  "fig3c": {
+    "number_markers": [
+      10,
+      12
+    ],
+    "unweighted": {
+      "frequency_kHz": [
+        1.055731432873666,
+        2.0706906372722895
+      ],
+      "ratio": 1.9613801131561823
+    },
+    "weighted": {
+      "frequency_kHz": [
+        1.0395328719892103,
+        2.0793436432185004
+      ],
+      "ratio": 2.0002673308825223
+    }
+  },
+  "fig3d": {
+    "t_ms": 0.30267175572519084,
+    "projected_phonon_difference": 0.5185185185185185,
+    "ideal_difference": 0.760387617449385
+  },
+  "s1": {
+    "population_minor": 0.13858321431162937,
+    "reconstructed_mean_n": 0.23384927683329104,
+    "lower_abs_rho_g0_e1": 0.2767342370344493,
+    "PPT_upper_abs_rho_g0_e1": 0.013694209571599437
+  }
+}

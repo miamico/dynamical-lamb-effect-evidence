@@ -1,0 +1,27 @@
+{
+  "figure": "Cheng arXiv v1, Fig. 3(d), solid curves with imperfections",
+  "time_ms": 0.30267175572519084,
+  "plus_by_interpolation_degree": {
+    "1": 0.68087234487622,
+    "2": 0.6860372391487596,
+    "3": 0.6860344143258957
+  },
+  "minus_by_interpolation_degree": {
+    "1": 0.04812039085013368,
+    "2": 0.04574602664095663,
+    "3": 0.04574412960326591
+  },
+  "projected_difference_by_interpolation_degree": {
+    "1": 0.6327519540260863,
+    "2": 0.640291212507803,
+    "3": 0.6402902847226298
+  },
+  "direct_gold_center_ordinate": 0.6862618432385874,
+  "red_interpolated_from_two_nearest_uncovered_columns": 0.04694229112833764,
+  "independent_local_difference": 0.6393195521102497,
+  "conservative_line_marker_reading_bracket": [
+    0.6227390180878553,
+    0.6554694229112834
+  ],
+  "bracket_assumption": "The red solid curve increases through the central marker as it does on either side. Includes full printed line thickness; not an experimental confidence interval."
+}
