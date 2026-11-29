@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.11
+matplotlib>=3.7
+threadpoolctl>=3.1
+# Optional. Only digitize.py needs these packages.
+PyMuPDF>=1.24
+Pillow>=10
