@@ -6,7 +6,9 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-root=Path(__file__).parent
+root = Path(__file__).resolve().parent
+ion = root / 'ion'
+figures = root.parent / 'paper' / 'figures'
 cfg={'pdf.fonttype':42,'font.family':'DejaVu Sans','font.size':9,'axes.titlesize':10,
      'axes.labelsize':9,'axes.spines.top':False,'axes.spines.right':False,'axes.linewidth':.65,
      'xtick.labelsize':8,'ytick.labelsize':8,'xtick.major.size':3,'ytick.major.size':3,
@@ -18,10 +20,10 @@ def title(axis, label):
     axis.set_title(label, loc='left', fontweight='bold', pad=6)
 
 
-phonons = np.genfromtxt(root / 'inputs/fig2_all_phonons.csv', delimiter=',', names=True)
-spin = np.genfromtxt(root / 'inputs/fig2_pair_check.csv', delimiter=',', names=True)
-curves = np.genfromtxt(root / 'inputs/ion_noise_model_curves.csv', delimiter=',', names=True)
-with (root / 'inputs/cheng_figure2.csv').open() as stream:
+phonons = np.genfromtxt(ion / 'inputs/fig2_all_phonons.csv', delimiter=',', names=True)
+spin = np.genfromtxt(ion / 'inputs/fig2_pair_check.csv', delimiter=',', names=True)
+curves = np.genfromtxt(ion / 'inputs/ion_noise_model_curves.csv', delimiter=',', names=True)
+with (ion / 'inputs/cheng_figure2.csv').open() as stream:
     pump_off = [row for row in csv.DictReader(stream) if row['series'] == 'n_off']
 
 indices = np.searchsorted(phonons['t_ms'], spin['t_ms'])
@@ -66,7 +68,7 @@ motion_axis.tick_params(axis='x', labelbottom=False, length=0)
 spin_axis.set_xticks([0, .5, 1, 1.5, 2], labels=['0', '0.5', '1', '1.5', '2'])
 spin_axis.set_xlabel('Evolution time (ms)', labelpad=2)
 
-with (root / 'cheng_checks/cheng_s1.csv').open() as stream:
+with (ion / 'cheng_checks/cheng_s1.csv').open() as stream:
     joint = {row['state']: row for row in csv.DictReader(stream)}
 states = ['g0', 'e1', 'g1', 'e0', 'g2', 'e2']
 populations = [float(joint[state]['population']) for state in states]
@@ -83,11 +85,11 @@ fig.legend([pump_on_markers, pump_off_markers, motion_axis.lines[1], motion_axis
            ['Pump on', 'Pump off', 'Slow detuning', 'White dephasing'],
            loc='lower left', bbox_to_anchor=(.068, .002), ncol=4, columnspacing=1.1,
            frameon=False, handlelength=1.55, handletextpad=.35)
-fig.savefig(root / 'figures/ion.pdf')
-fig.savefig(root / 'figures/ion.png', dpi=230)
+fig.savefig(figures / 'ion.pdf')
+fig.savefig(figures / 'ion.png', dpi=230)
 plt.close(fig)
 
-lu=np.load(root/'inputs/cavity_route_maps.npz')
+lu=np.load(root / 'circuits/microwave/cavity_route_maps.npz')
 x,y=lu['x'],lu['y']; idx=np.argmin(abs(x-4790.33))
 assert lu['held'][idx]
 fig,axes=plt.subplots(1,2,figsize=(7.17,2.16),gridspec_kw={'wspace':.44})
@@ -107,6 +109,6 @@ axes[1].ticklabel_format(useOffset=False);axes[1].grid(axis='y',lw=.5,color='#d8
 handles,labels=axes[1].get_legend_handles_labels()
 fig.legend(handles,labels,loc='lower center',bbox_to_anchor=(.775,.000),ncol=3,columnspacing=.65,
            frameon=False,handlelength=1.25,handletextpad=.3,fontsize=7)
-fig.savefig(root/'figures/circuit.pdf',dpi=185)
-fig.savefig(root/'figures/circuit.png',dpi=230)
+fig.savefig(figures / 'circuit.pdf',dpi=185)
+fig.savefig(figures / 'circuit.png',dpi=230)
 plt.close(fig)

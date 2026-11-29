@@ -1,6 +1,6 @@
 # Uncertainty of the trapped-ion oscillation rate
 
-Run `OPENBLAS_NUM_THREADS=1 python ion_rate_uncertainty.py` in the archive root with NumPy, SciPy and NLopt installed. The program reads the 30 pump-on phonon markers in `inputs/fig2_all_phonons.csv` and the earlier 21-marker subset in `inputs/cheng_figure2.csv`. It writes `inputs/ion_rate_uncertainty.json`. Results use SciPy 1.17.0 and NLopt 2.11.0.
+Run `OPENBLAS_NUM_THREADS=1 python ion_rate_uncertainty.py` in `analysis/ion/` with NumPy, SciPy and NLopt installed. The program reads the 30 pump-on phonon markers in `inputs/fig2_all_phonons.csv` and the earlier 21-marker subset in `inputs/cheng_figure2.csv`. It writes `inputs/ion_rate_uncertainty.json`. Results use SciPy 1.17.0 and NLopt 2.11.0.
 
 The fit models mean occupation as a constant minus a damped cosine. The fitted quantities are offset, positive amplitude, nonnegative decay, cyclic frequency $f$, and oscillation phase. The free phase describes the position of the peaks relative to the plotted time origin. Fixing it to zero starts the cosine at unity as in the ideal vacuum population formula. In the primary fit all 30 occupations receive equal weight. The alternative weighting divides each residual by the half-length of its error bar, so a point's contribution to the sum of squares is weighted by the reciprocal of its squared half-length. Cheng and colleagues identify error bars but their published figure and supplement do not specify an independent Gaussian sampling law or a covariance matrix for these reconstructed occupations.
 

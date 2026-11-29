@@ -1,6 +1,6 @@
 """Cycle-resolved check of the calibrated open-system prediction for Cheng Fig. 2.
 
-Run next to ion_forward.py and the inputs/ folder in the archive. Inputs are
+Run next to ion_forward.py and the inputs/ folder in the ion analysis directory. Inputs are
 the 30 phonon occupations, seven cap-recoverable spin observations, archived
 fit settings and nominal forward trace. A cycle maximum over the observable
 spin samples is a lower bound on the true peak, and a minimum over sampled

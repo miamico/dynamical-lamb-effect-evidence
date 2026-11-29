@@ -9,7 +9,7 @@ import numpy as np
 from scipy.ndimage import gaussian_filter1d
 
 root=Path(__file__).resolve().parent
-table=root/'inputs/koenig_contrast.csv'
+table = root / 'koenig_contrast.csv'
 fa, fb, shift = 6.704, 5.573, -.009158  # GHz, static frequencies and cross-Kerr shift
 
 def from_native(source):

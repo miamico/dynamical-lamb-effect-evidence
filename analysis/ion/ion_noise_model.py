@@ -21,6 +21,7 @@ from ion_forward import open_curves
 from ion_model_fit import read_data
 
 ROOT = Path(__file__).resolve().parent
+FIGURES = ROOT.parents[1] / "paper" / "figures"
 RAMSEY_TIME_MS = 1.0
 SIGMA_KHZ = np.sqrt(2)/(2*np.pi*RAMSEY_TIME_MS)
 NOMINAL_G_KHZ = 1.92*j1(1.5)
@@ -161,8 +162,8 @@ def figure(t, n, half, spin, rates):
     fig.legend(*axes[0].get_legend_handles_labels(), loc='lower center', ncol=2,
                columnspacing=1.4, frameon=False, fontsize=8.5)
     fig.tight_layout(rect=(0, 0.08, 1, 1), h_pad=1.1)
-    fig.savefig(ROOT/'figures/ion_noise_model.png', dpi=220)
-    fig.savefig(ROOT/'figures/ion_noise_model.pdf')
+    fig.savefig(FIGURES / 'ion_noise_model.png', dpi=220)
+    fig.savefig(FIGURES / 'ion_noise_model.pdf')
     plt.close(fig)
 
 
