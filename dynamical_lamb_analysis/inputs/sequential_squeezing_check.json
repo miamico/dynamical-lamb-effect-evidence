@@ -1,0 +1,10 @@
+{
+  "t_ms": 0.2112631244034362,
+  "measured_spin_probability": 0.9159428411319698,
+  "measured_mean_phonons": 0.868390470656595,
+  "initial_thermal_mean": 0.05,
+  "inferred_mean_before_exchange": 1.784333311788565,
+  "squeezed_thermal_vacuum_probability": 0.5937219306167179,
+  "upper_spin_probability_after_exchange": 0.40627806938328215,
+  "idle_heating_quanta_in_interval": 0.004225262488068724
+}

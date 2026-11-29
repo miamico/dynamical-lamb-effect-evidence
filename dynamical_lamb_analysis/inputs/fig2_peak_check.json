@@ -1,0 +1,23 @@
+{
+  "marker_index": 3,
+  "t_ms": 0.2112631244034362,
+  "Pe": {
+    "value": 0.9159428411319698,
+    "halfbar": 0.012328383300644438,
+    "top_cap_y_pixel": 669.5,
+    "bottom_cap_y_pixel": 713.5
+  },
+  "n_off": {
+    "value": 0.04924462521789657,
+    "halfbar": 0.031812899477048226,
+    "top_cap_y_pixel": 2190.0,
+    "bottom_cap_y_pixel": 2299.5
+  },
+  "n_on": {
+    "value": 0.868390470656595,
+    "halfbar": 0.14264962231260894,
+    "top_cap_y_pixel": 589.5,
+    "bottom_cap_y_pixel": 1080.5
+  },
+  "exchange_background_upper_bound": 0.05422526248806873
+}

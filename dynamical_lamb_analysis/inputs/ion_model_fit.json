@@ -1,0 +1,24 @@
+{
+  "observations": 30,
+  "nominal_G_over_2pi_kHz": 1.0712380951873914,
+  "fitted_G_over_2pi_kHz": 1.0168455509144494,
+  "rms_phonons_nominal": 0.2273476458888548,
+  "rms_phonons_fitted": 0.15956965883928112,
+  "conditional_95_percent_profile_F_interval_kHz": [
+    0.9969754699051093,
+    1.0366527033386266
+  ],
+  "interval_assumption": "Approximate nonlinear profile F, independent equal-variance Gaussian residuals, all reported noise parameters fixed. Model discrepancy and calibration covariance are outside this interval.",
+  "cutoff_change_8_minus_6_kHz": 5.32837027833466e-08,
+  "plotted_halfwidth_sensitivity": {
+    "points": 30,
+    "G_over_2pi_kHz": 1.0223138087414996,
+    "sum_squared_standardized_residuals": 198.4513784112775,
+    "residual_degrees_of_freedom": 29
+  },
+  "local_derivatives_fitted_rate_kHz_per_calibration_unit": {
+    "initial_n": 0.005465499385959305,
+    "t2_ms": -0.003676500677263217,
+    "heating_per_second": 1.1275402441501825e-05
+  }
+}
