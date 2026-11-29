@@ -1,0 +1,172 @@
+{
+  "iSWAP": {
+    "delta_Phi0": 0.02801381,
+    "measured_oscillation_MHz_from_Fig4a": 1.079999,
+    "3x3x4_96": {
+      "0": {
+        "pump_frequency_GHz": 0.5706681825148456,
+        "population_oscillation_MHz": 1.046886259622343,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9995429866418406,
+          0.9997482176385423
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 0.5706412875161345,
+        "population_oscillation_MHz": 1.2823444939280257,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9994355923646117,
+          0.9996851305023856
+        ]
+      }
+    },
+    "4x4x5_128": {
+      "0": {
+        "pump_frequency_GHz": 0.5706685576520868,
+        "population_oscillation_MHz": 1.0469683618263772,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9995429158193658,
+          0.9997481649138231
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 0.5706416379262871,
+        "population_oscillation_MHz": 1.2825026491578941,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9994354947239091,
+          0.9996850344764929
+        ]
+      }
+    },
+    "4x4x7_256": {
+      "0": {
+        "pump_frequency_GHz": 0.5706685411497572,
+        "population_oscillation_MHz": 1.0470518647695402,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.999542842173218,
+          0.9997481105690879
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 0.5706416169254391,
+        "population_oscillation_MHz": 1.282607560554826,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9994354044063677,
+          0.9996849659982965
+        ]
+      }
+    }
+  },
+  "bSWAP": {
+    "delta_Phi0": 0.0763828,
+    "measured_oscillation_MHz_from_Fig4a": 0.709999,
+    "3x3x4_96": {
+      "0": {
+        "pump_frequency_GHz": 9.386426148890477,
+        "population_oscillation_MHz": 0.6486839703006106,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9999288476238084,
+          0.9999646303296099
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 9.385281282707963,
+        "population_oscillation_MHz": 4.268972547806069,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9960838579515494,
+          0.9966170760698871
+        ]
+      }
+    },
+    "4x4x5_128": {
+      "0": {
+        "pump_frequency_GHz": 9.386402217706406,
+        "population_oscillation_MHz": 0.64908881711823,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9999292109462075,
+          0.9999650772121835
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 9.385204116755324,
+        "population_oscillation_MHz": 4.356036801706918,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.995868343251582,
+          0.9965332698316747
+        ]
+      }
+    },
+    "4x4x7_128": {
+      "0": {
+        "pump_frequency_GHz": 9.38640221762886,
+        "population_oscillation_MHz": 0.6490888180262906,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.99992921074646,
+          0.999965077014247
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 9.385168755263752,
+        "population_oscillation_MHz": 4.362833679284577,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9957571682452818,
+          0.996439674810671
+        ]
+      }
+    },
+    "4x4x9_128": {
+      "0": {
+        "pump_frequency_GHz": 9.386402217628838,
+        "population_oscillation_MHz": 0.6490888180268714,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9999292107464185,
+          0.9999650770142033
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 9.385169203754337,
+        "population_oscillation_MHz": 4.363454297865009,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9957662479385868,
+          0.9964533242808715
+        ]
+      }
+    },
+    "4x4x9_256": {
+      "0": {
+        "pump_frequency_GHz": 9.38640221774361,
+        "population_oscillation_MHz": 0.6491373668979691,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9999292065887845,
+          0.9999650758233644
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 9.38516904984399,
+        "population_oscillation_MHz": 4.363797153645528,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9957655241357276,
+          0.9964526942527934
+        ]
+      }
+    },
+    "5x5x9_128": {
+      "0": {
+        "pump_frequency_GHz": 9.386402183941163,
+        "population_oscillation_MHz": 0.6490892595045831,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.999929219827403,
+          0.9999650860669445
+        ]
+      },
+      "1": {
+        "pump_frequency_GHz": 9.385172129020527,
+        "population_oscillation_MHz": 4.362717713314937,
+        "two_static_state_overlap_of_each_Floquet_state": [
+          0.9956307034996391,
+          0.9962378463332899
+        ]
+      }
+    }
+  }
+}
