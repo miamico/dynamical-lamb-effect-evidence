@@ -1,0 +1,284 @@
+\begin{thebibliography}{99}
+
+\bibitem{lamb}
+W.~E. Lamb, Jr. and R.~C. Retherford,
+  \href{https://doi.org/10.1103/physrev.72.241}{{Fine Structure of the Hydrogen
+  Atom by a Microwave Method}}, \emph{Phys. Rev.} \textbf{72}, 241 (1947).
+
+\bibitem{fedotov}
+A.~M. Fedotov, N.~B. Narozhny, and {\relax Yu}.~E. Lozovik,
+  \href{https://doi.org/10.1016/s0375-9601(00)00542-9}{{``Shaking'' of an atom
+  in a non-stationary cavity}}, \emph{Phys. Lett. A} \textbf{274}, 213 (2000).
+
+\bibitem{narozhny}
+N.~B. Narozhny, A.~M. Fedotov, and {\relax Yu}.~E. Lozovik,
+  \href{https://doi.org/10.1103/physreva.64.053807}{{Dynamical Lamb effect
+  versus dynamical Casimir effect}}, \emph{Phys. Rev. A} \textbf{64}, 053807
+  (2001).
+
+\bibitem{shapiro}
+D.~S. Shapiro, A.~A. Zhukov, W.~V. Pogosov, and {\relax Yu}.~E. Lozovik,
+  \href{https://doi.org/10.1103/physreva.91.063814}{{Dynamical Lamb effect in a
+  tunable superconducting qubit-cavity system}}, \emph{Phys. Rev. A}
+  \textbf{91}, 063814 (2015).
+
+\bibitem{amico19}
+M.~Amico, O.~L. Berman, and R.~{\relax Ya}. Kezerashvili,
+  \href{https://doi.org/10.1103/physreva.100.013841}{{Dynamical Lamb effect in
+  a superconducting circuit}}, \emph{Phys. Rev. A} \textbf{100}, 013841 (2019).
+
+\bibitem{amico17}
+M.~Amico, O.~L. Berman, and R.~{\relax Ya}. Kezerashvili,
+  \href{https://doi.org/10.1103/physreva.96.032328}{{Tunable quantum
+  entanglement of three qubits in a nonstationary cavity}}, \emph{Phys. Rev. A}
+  \textbf{96}, 032328 (2017).
+
+\bibitem{amico18}
+M.~Amico, O.~L. Berman, and R.~{\relax Ya}. Kezerashvili,
+  \href{https://doi.org/10.1103/physreva.98.042325}{{Dissipative quantum
+  entanglement dynamics of two and three qubits due to the dynamical Lamb
+  effect}}, \emph{Phys. Rev. A} \textbf{98}, 042325 (2018).
+
+\bibitem{thesis}
+M.~Amico, \href{https://academicworks.cuny.edu/gc_etds/3699/}{{Generating
+  Entanglement with the Dynamical Lamb Effect}}, Ph.D. thesis, Graduate Center,
+  City University of New York (2020).
+
+\bibitem{amico21}
+M.~Amico and R.~{\relax Ya}. Kezerashvili,
+  \href{https://doi.org/10.1088/1361-6455/abc7fc}{{Dynamics of a
+  qubit-oscillator system with periodically varying coupling}}, \emph{J. Phys.
+  B} \textbf{54}, 015502 (2021).
+
+\bibitem{meekhof}
+D.~M. Meekhof, C.~Monroe, B.~E. King, W.~M. Itano, and D.~J. Wineland,
+  \href{https://doi.org/10.1103/physrevlett.76.1796}{{Generation of
+  Nonclassical Motional States of a Trapped Atom}}, \emph{Phys. Rev. Lett.}
+  \textbf{76}, 1796 (1996).
+
+\bibitem{chiorescu}
+I.~Chiorescu, P.~Bertet, K.~Semba \emph{et~al.},
+  \href{https://doi.org/10.1038/nature02831}{{Coherent dynamics of a flux qubit
+  coupled to a harmonic oscillator}}, \emph{Nature} \textbf{431}, 159 (2004).
+
+\bibitem{wallraff}
+A.~Wallraff, D.~I. Schuster, A.~Blais \emph{et~al.},
+  \href{https://doi.org/10.1103/physrevlett.99.050501}{{Sideband Transitions
+  and Two-Tone Spectroscopy of a Superconducting Qubit Strongly Coupled to an
+  On-Chip Cavity}}, \emph{Phys. Rev. Lett.} \textbf{99}, 050501 (2007).
+
+\bibitem{leek}
+P.~J. Leek, S.~Filipp, P.~Maurer \emph{et~al.},
+  \href{https://doi.org/10.1103/physrevb.79.180511}{{Using sideband transitions
+  for two-qubit operations in superconducting circuits}}, \emph{Phys. Rev. B}
+  \textbf{79}, 180511(R) (2009).
+
+\bibitem{cheng}
+X.~Cheng, Y.~Li, Z.~Tian \emph{et~al.},
+  \href{https://doi.org/10.1007/s11433-025-2841-0}{{Quantum simulation of
+  oscillatory Unruh effect with superposed trajectories}}, \emph{Sci. China
+  Phys. Mech. Astron.} \textbf{69}, 230411 (2026).
+
+\bibitem{lu}
+Y.~Lu, S.~Chakram, N.~Leung \emph{et~al.},
+  \href{https://doi.org/10.1103/physrevlett.119.150502}{{Universal
+  Stabilization of a Parametrically Coupled Qubit}}, \emph{Phys. Rev. Lett.}
+  \textbf{119}, 150502 (2017).
+
+\bibitem{vool}
+U.~Vool, A.~Kou, W.~C. Smith \emph{et~al.},
+  \href{https://doi.org/10.1103/physrevapplied.9.054046}{{Driving Forbidden
+  Transitions in the Fluxonium Artificial Atom}}, \emph{Phys. Rev. Applied}
+  \textbf{9}, 054046 (2018).
+
+\bibitem{scully}
+M.~O. Scully, V.~V. Kocharovsky, A.~Belyanin, E.~Fry, and F.~Capasso,
+  \href{https://doi.org/10.1103/physrevlett.91.243004}{{Enhancing Acceleration
+  Radiation from Ground-State Atoms via Cavity Quantum Electrodynamics}},
+  \emph{Phys. Rev. Lett.} \textbf{91}, 243004 (2003).
+
+\bibitem{feli}
+S.~Felicetti, C.~Sabín, I.~Fuentes \emph{et~al.},
+  \href{https://doi.org/10.1103/physrevb.92.064501}{{Relativistic motion with
+  superconducting qubits}}, \emph{Phys. Rev. B} \textbf{92}, 064501 (2015).
+
+\bibitem{huroura}
+B.~L. Hu and A.~Roura,
+  \href{https://doi.org/10.1103/physrevlett.93.129301}{{Comment on ``Enhancing
+  Acceleration Radiation from Ground-State Atoms via Cavity Quantum
+  Electrodynamics''}}, \emph{Phys. Rev. Lett.} \textbf{93}, 129301 (2004).
+
+\bibitem{unruh}
+W.~G. Unruh, \href{https://doi.org/10.1103/physrevd.14.870}{{Notes on
+  black-hole evaporation}}, \emph{Phys. Rev. D} \textbf{14}, 870 (1976).
+
+\bibitem{doukas}
+J.~Doukas, S.-Y. Lin, B.~L. Hu, and R.~B. Mann,
+  \href{https://doi.org/10.1007/jhep11(2013)119}{{Unruh effect under
+  non-equilibrium conditions: oscillatory motion of an Unruh-DeWitt detector}},
+  \emph{J. High Energy Phys.} \textbf{11}, 119 (2013).
+
+\bibitem{luo}
+Z.~Luo, Y.~Li, X.~Zhao \emph{et~al.},
+  \href{https://doi.org/10.1103/fckc-3kbv}{{Experimental demonstration of the
+  timelike Unruh effect with a trapped-ion system}}, \emph{Phys. Rev. Lett.},
+  accepted (2026).
+
+\bibitem{luthesis}
+Y.~Lu,
+  \href{https://schusterlab.stanford.edu/static/pdfs/Yao_thesis.pdf}{{Parametric
+  Control of Flux-Tunable Superconducting Circuits}}, Ph.D. thesis, University
+  of Chicago (2019).
+
+\bibitem{li}
+Z.~Li, T.~Roy, Y.~Lu, E.~Kapit, and D.~I. Schuster,
+  \href{https://doi.org/10.1038/s41467-024-51262-4}{{Autonomous stabilization
+  with programmable stabilized state}}, \emph{Nat. Commun.} \textbf{15}, 6978
+  (2024).
+
+\bibitem{koenig}
+J.~D. Koenig, G.~Barbieri, F.~{Fani Sani} \emph{et~al.},
+  \href{https://doi.org/10.1103/3pf2-8n9b}{{Flux-modulated tunable interaction
+  regimes in two strongly nonlinear oscillators}}, \emph{Phys. Rev. Research}
+  \textbf{8}, 013192 (2026).
+
+\bibitem{koenigdata}
+J.~Koenig,
+  \href{https://doi.org/10.4121/0d0ef8aa-43d9-46ab-8afd-e02b76f2469a}{{Data and
+  scripts underlying the PhD thesis: Parametrically Activated Interactions in
+  Circuit Quantum Electrodynamical Systems}}, 4TU.ResearchData (2024).
+
+\bibitem{lv}
+D.~Lv, S.~An, Z.~Liu \emph{et~al.},
+  \href{https://doi.org/10.1103/physrevx.8.021027}{{Quantum Simulation of the
+  Quantum Rabi Model in a Trapped Ion}}, \emph{Phys. Rev. X} \textbf{8}, 021027
+  (2018).
+
+\bibitem{koch}
+J.~Koch, G.~R. Hunanyan, T.~Ockenfels \emph{et~al.},
+  \href{https://doi.org/10.1038/s41467-023-36611-z}{{Quantum Rabi dynamics of
+  trapped atoms far in the deep strong coupling regime}}, \emph{Nat. Commun.}
+  \textbf{14}, 954 (2023).
+
+\bibitem{langford}
+N.~K. Langford, R.~Sagastizabal, M.~Kounalakis \emph{et~al.},
+  \href{https://doi.org/10.1038/s41467-017-01061-x}{{Experimentally simulating
+  the dynamics of quantum light and matter at deep-strong coupling}},
+  \emph{Nat. Commun.} \textbf{8}, 1715 (2017).
+
+\bibitem{chen}
+Z.~Chen, Y.~Wang, T.~Li \emph{et~al.},
+  \href{https://doi.org/10.1103/physreva.96.012325}{{Single-photon-driven
+  high-order sideband transitions in an ultrastrongly coupled
+  circuit-quantum-electrodynamics system}}, \emph{Phys. Rev. A} \textbf{96},
+  012325 (2017).
+
+\bibitem{simon}
+J.~Simon, H.~Tanji, J.~K. Thompson, and V.~Vuletić,
+  \href{https://doi.org/10.1103/physrevlett.98.183601}{{Interfacing Collective
+  Atomic Excitations and Single Photons}}, \emph{Phys. Rev. Lett.} \textbf{98},
+  183601 (2007).
+
+\bibitem{roth17}
+M.~Roth, M.~Ganzhorn, N.~Moll \emph{et~al.},
+  \href{https://doi.org/10.1103/PhysRevA.96.062323}{{Analysis of a
+  parametrically driven exchange-type gate and a two-photon excitation gate
+  between superconducting qubits}}, \emph{Phys. Rev. A} \textbf{96}, 062323
+  (2017).
+
+\bibitem{rotherr}
+M.~Roth, M.~Ganzhorn, N.~Moll \emph{et~al.},
+  \href{https://doi.org/10.1103/PhysRevA.97.049903}{{Erratum: Analysis of a
+  parametrically driven exchange-type gate and a two-photon excitation gate
+  between superconducting qubits [Phys. Rev. A 96, 062323 (2017)]}},
+  \emph{Phys. Rev. A} \textbf{97}, 049903 (2018).
+
+\bibitem{zhang24}
+H.~Zhang, C.~Ding, D.~K. Weiss \emph{et~al.},
+  \href{https://doi.org/10.1103/PRXQuantum.5.020326}{{Tunable Inductive Coupler
+  for High-Fidelity Gates Between Fluxonium Qubits}}, \emph{PRX Quantum}
+  \textbf{5}, 020326 (2024).
+
+\bibitem{wilson}
+C.~M. Wilson, G.~Johansson, A.~Pourkabirian \emph{et~al.},
+  \href{https://doi.org/10.1038/nature10561}{{Observation of the dynamical
+  Casimir effect in a superconducting circuit}}, \emph{Nature} \textbf{479},
+  376 (2011).
+
+\bibitem{lahteenmaki}
+P.~Lähteenmäki, G.~S. Paraoanu, J.~Hassel, and P.~J. Hakonen,
+  \href{https://doi.org/10.1073/pnas.1212705110}{{Dynamical Casimir effect in a
+  Josephson metamaterial}}, \emph{Proc. Natl. Acad. Sci. USA} \textbf{110},
+  4234 (2013).
+
+\bibitem{hu}
+J.~Hu, L.~Feng, Z.~Zhang, and C.~Chin,
+  \href{https://doi.org/10.1038/s41567-019-0537-1}{{Quantum simulation of Unruh
+  radiation}}, \emph{Nat. Phys.} \textbf{15}, 785 (2019).
+
+\bibitem{gunter}
+G.~Günter, A.~A. Anappara, J.~Hees \emph{et~al.},
+  \href{https://doi.org/10.1038/nature07838}{{Sub-cycle switch-on of
+  ultrastrong light--matter interaction}}, \emph{Nature} \textbf{458}, 178
+  (2009).
+
+\bibitem{halbhuber}
+M.~Halbhuber, J.~Mornhinweg, V.~Zeller \emph{et~al.},
+  \href{https://doi.org/10.1038/s41566-020-0673-2}{{Non-adiabatic stripping of
+  a cavity field from electrons in the deep-strong coupling regime}},
+  \emph{Nat. Photon.} \textbf{14}, 675 (2020).
+
+\bibitem{rentrop}
+T.~Rentrop, A.~Trautmann, F.~A. Olivares \emph{et~al.},
+  \href{https://doi.org/10.1103/physrevx.6.041041}{{Observation of the Phononic
+  Lamb Shift with a Synthetic Vacuum}}, \emph{Phys. Rev. X} \textbf{6}, 041041
+  (2016).
+
+\bibitem{colla}
+A.~Colla, F.~Hasse, D.~Palani \emph{et~al.},
+  \href{https://doi.org/10.1038/s41467-025-57840-4}{{Observing time-dependent
+  energy level renormalisation in an ultrastrongly coupled open system}},
+  \emph{Nat. Commun.} \textbf{16}, 2502 (2025).
+
+\bibitem{peres}
+A.~Peres, \href{https://doi.org/10.1103/physrevlett.77.1413}{{Separability
+  Criterion for Density Matrices}}, \emph{Phys. Rev. Lett.} \textbf{77}, 1413
+  (1996).
+
+\bibitem{poletto12}
+S.~Poletto, J.~M. Gambetta, S.~T. Merkel \emph{et~al.},
+  \href{https://doi.org/10.1103/PhysRevLett.109.240505}{{Entanglement of Two
+  Superconducting Qubits in a Waveguide Cavity via Monochromatic Two-Photon
+  Excitation}}, \emph{Phys. Rev. Lett.} \textbf{109}, 240505 (2012).
+
+\bibitem{ganzhorn20}
+M.~Ganzhorn, G.~Salis, D.~J. Egger \emph{et~al.},
+  \href{https://doi.org/10.1103/PhysRevResearch.2.033447}{{Benchmarking the
+  noise sensitivity of different parametric two-qubit gates in a single
+  superconducting quantum computing platform}}, \emph{Phys. Rev. Research}
+  \textbf{2}, 033447 (2020).
+
+\bibitem{noh23}
+T.~Noh, Z.~Xiao, X.~Y. Jin \emph{et~al.},
+  \href{https://doi.org/10.1038/s41567-023-02107-2}{Strong parametric
+  dispersive shifts in a statically decoupled two-qubit cavity {QED} system},
+  \emph{Nat. Phys.} \textbf{19}, 1445--1451 (2023).
+
+\bibitem{fd10}
+P.~Forn-D{\'i}az, J.~Lisenfeld, D.~Marcos \emph{et~al.},
+  \href{https://doi.org/10.1103/PhysRevLett.105.237001}{Observation of the
+  {Bloch--Siegert} Shift in a Qubit-Oscillator System in the Ultrastrong
+  Coupling Regime}, \emph{Phys. Rev. Lett.} \textbf{105}, 237001 (2010).
+
+\bibitem{fd16}
+P.~Forn-D{\'i}az, G.~Romero, C.~J. P.~M. Harmans, E.~Solano, and J.~E. Mooij,
+  \href{https://doi.org/10.1038/srep26720}{Broken selection rule in the quantum
+  {Rabi} model}, \emph{Sci. Rep.} \textbf{6}, 26720 (2016).
+
+\bibitem{wang23}
+S.-P. Wang, A.~Ridolfo, T.~Li \emph{et~al.},
+  \href{https://doi.org/10.1038/s41467-023-40097-0}{Probing the symmetry
+  breaking of a light--matter system by an ancillary qubit}, \emph{Nat.
+  Commun.} \textbf{14}, 4397 (2023).
+
+\end{thebibliography}
